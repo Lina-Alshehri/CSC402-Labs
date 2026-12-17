@@ -26,4 +26,4 @@ The attached screenshot shows the original repositories and their previous updat
 
 4. Supporting Evidence
 
-Screenshot of the original GitHub repositories and their update dates.
+![Original GitHub Repositories](Original-Repositories.png.jpeg)
